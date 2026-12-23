@@ -1,3 +1,4 @@
+/* Variables de thème : palette lin, grenat et paires typographiques partagées sur tout le site */
 :root {
   --lin: #f8f3ee;
   --papier: #fffdfb;
@@ -11,16 +12,19 @@
   --sans: "Plus Jakarta Sans", system-ui, sans-serif;
 }
 
+/* Remise à zéro des marges et calcul de boîte cohérent pour tous les éléments */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+/* Défilement fluide lors du saut vers les ancres de section */
 html {
   scroll-behavior: smooth;
 }
 
+/* Mise en page de base du document avec le fond lin et la typographie courante */
 body {
   background: var(--lin);
   color: var(--encre);
@@ -28,18 +32,20 @@ body {
   line-height: 1.65;
 }
 
+/* Liens héritant de la couleur contextuelle sans soulignement par défaut */
 a {
   color: inherit;
   text-decoration: none;
 }
 
+/* Conteneur centré plafonné pour garder une lecture confortable sur grand écran */
 .wrap {
   max-width: 1160px;
   margin: 0 auto;
   padding: 0 28px;
 }
 
-/* En-tête éditorial */
+/* Bandeau supérieur collant avec léger flou d'arrière-plan */
 .site-header {
   position: sticky;
   top: 0;
@@ -49,6 +55,7 @@ a {
   border-bottom: 1px solid var(--filet);
 }
 
+/* Alignement horizontal du titre du carnet et de la navigation principale */
 .header-inner {
   display: flex;
   justify-content: space-between;
@@ -58,12 +65,14 @@ a {
   gap: 20px;
 }
 
+/* Bloc identitaire regroupant le nom du site et la signature de l'autrice */
 .brand {
   display: flex;
   align-items: baseline;
   gap: 10px;
 }
 
+/* Titre éditorial en serif dans le rouge le plus profond de la palette */
 .brand-name {
   font-family: var(--serif);
   font-size: 1.75rem;
@@ -72,16 +81,19 @@ a {
   letter-spacing: -0.01em;
 }
 
+/* Mention secondaire discrète à côté du nom du carnet */
 .brand-sub {
   font-size: 0.85rem;
   color: var(--doux);
 }
 
+/* Liste horizontale des liens de navigation du site */
 .main-nav {
   display: flex;
   gap: 28px;
 }
 
+/* Liens de navigation avec soulignement discret au survol */
 .main-nav a {
   font-size: 0.92rem;
   font-weight: 500;
@@ -91,17 +103,19 @@ a {
   transition: color 0.2s, border-color 0.2s;
 }
 
+/* Mise en évidence des liens actifs ou survolés dans le menu */
 .main-nav a:hover {
   color: var(--rouge);
   border-bottom-color: var(--rouge);
 }
 
-/* Une asymétrique */
+/* Section d'ouverture éditoriale séparée du catalogue par un filet */
 .une {
   border-bottom: 1px solid var(--filet);
   padding: 64px 0 72px;
 }
 
+/* Disposition en deux colonnes déséquilibrées pour le texte d'accroche et la photo */
 .une-grid {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
@@ -109,6 +123,7 @@ a {
   align-items: center;
 }
 
+/* Surtitre de rubrique en petites capitales espacées */
 .rubrique {
   font-size: 0.74rem;
   font-weight: 700;
@@ -118,6 +133,7 @@ a {
   margin-bottom: 14px;
 }
 
+/* Titre principal de la une dimensionné de manière fluide */
 .une h1 {
   font-family: var(--serif);
   font-size: clamp(2.6rem, 5vw, 4.1rem);
@@ -126,11 +142,13 @@ a {
   margin-bottom: 20px;
 }
 
+/* Mise en valeur italique de certains mots clés dans le titre */
 .une h1 em {
   font-style: italic;
   color: var(--rouge);
 }
 
+/* Chapeau introductif calibré pour une largeur de ligne agréable */
 .chapo {
   font-size: 1.05rem;
   color: var(--doux);
@@ -138,12 +156,14 @@ a {
   margin-bottom: 30px;
 }
 
+/* Rangée de boutons d'action principaux sous le chapeau */
 .une-actions {
   display: flex;
   gap: 14px;
   flex-wrap: wrap;
 }
 
+/* Bouton plein grenat pour les actions prioritaires */
 .btn-plein {
   display: inline-block;
   background: var(--rouge);
@@ -157,11 +177,13 @@ a {
   transition: background 0.2s;
 }
 
+/* Assombrissement du bouton plein au survol */
 .btn-plein:hover {
   background: var(--rouge-sombre);
   border-color: var(--rouge-sombre);
 }
 
+/* Bouton contour pour les actions secondaires et liens de retour */
 .btn-ligne {
   display: inline-block;
   background: transparent;
@@ -175,17 +197,20 @@ a {
   transition: background 0.2s, color 0.2s;
 }
 
+/* Inversion des couleurs du bouton contour au survol */
 .btn-ligne:hover {
   background: var(--rouge-sombre);
   color: #ffffff;
 }
 
+/* Cadre de la photo mise en avant dans la colonne droite de la une */
 .une-visuel {
   display: block;
   background: var(--papier);
   border: 1px solid var(--filet);
 }
 
+/* Recadrage uniforme de l'illustration de une */
 .une-visuel img {
   width: 100%;
   height: 360px;
@@ -193,6 +218,7 @@ a {
   display: block;
 }
 
+/* Légende empilée sous l'image mise en avant */
 .une-legende {
   padding: 18px 22px;
   display: flex;
@@ -200,6 +226,7 @@ a {
   gap: 4px;
 }
 
+/* Étiquette de catégorie utilisée dans les légendes éditoriales */
 .tag-rouge {
   font-size: 0.72rem;
   font-weight: 700;
@@ -208,21 +235,24 @@ a {
   color: var(--rouge);
 }
 
+/* Titre de la recette mise en avant dans sa légende */
 .une-legende strong {
   font-family: var(--serif);
   font-size: 1.45rem;
 }
 
+/* Sous-texte descriptif de la légende de une */
 .une-legende span:last-child {
   font-size: 0.86rem;
   color: var(--doux);
 }
 
-/* Catalogue */
+/* Rythme vertical commun aux grandes sections du site */
 .bloc-section {
   padding: 68px 0;
 }
 
+/* En-tête du catalogue combinant titre de section, recherche et onglets */
 .entete-catalogue {
   display: flex;
   justify-content: space-between;
@@ -232,12 +262,14 @@ a {
   margin-bottom: 36px;
 }
 
+/* Titre principal de la grille de recettes */
 .entete-catalogue h2 {
   font-family: var(--serif);
   font-size: 2.5rem;
   color: var(--rouge-sombre);
 }
 
+/* Colonne regroupant le champ de recherche et les filtres thématiques */
 .outils-filtre {
   display: flex;
   flex-direction: column;
@@ -245,6 +277,7 @@ a {
   gap: 12px;
 }
 
+/* Champ de saisie pour filtrer les recettes par mot-clé */
 #champ-recherche {
   width: 300px;
   max-width: 100%;
@@ -255,12 +288,14 @@ a {
   font-size: 0.9rem;
 }
 
+/* Groupe de boutons de filtrage par catégorie */
 .onglets {
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
 }
 
+/* Bouton de filtre inactif au style papier */
 .onglet {
   background: var(--papier);
   border: 1px solid var(--filet);
@@ -273,6 +308,7 @@ a {
   transition: all 0.15s;
 }
 
+/* État actif et survol des onglets de catégorie */
 .onglet:hover,
 .onglet.actif {
   background: var(--rouge);
@@ -280,12 +316,14 @@ a {
   color: #ffffff;
 }
 
+/* Grille responsive des cartes de recettes */
 .grille-recettes {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
   gap: 30px;
 }
 
+/* Carte individuelle d'une recette dans le catalogue */
 .carte {
   background: var(--papier);
   border: 1px solid var(--filet);
@@ -294,11 +332,13 @@ a {
   transition: border-color 0.2s, transform 0.2s;
 }
 
+/* Légère élévation et bordure grenat au survol d'une carte */
 .carte:hover {
   border-color: var(--rouge);
   transform: translateY(-3px);
 }
 
+/* Zone d'image supérieure de la carte servant de conteneur au badge */
 .carte-visuel {
   position: relative;
   display: block;
@@ -306,6 +346,7 @@ a {
   overflow: hidden;
 }
 
+/* Photo de la carte avec léger zoom au survol */
 .carte-visuel img {
   width: 100%;
   height: 100%;
@@ -313,10 +354,12 @@ a {
   transition: transform 0.35s ease;
 }
 
+/* Zoom progressif de l'image lorsque la carte est survolée */
 .carte:hover .carte-visuel img {
   transform: scale(1.03);
 }
 
+/* Badge de catégorie positionné dans l'angle supérieur gauche de la photo */
 .badge-cat {
   position: absolute;
   top: 12px;
@@ -330,6 +373,7 @@ a {
   padding: 5px 10px;
 }
 
+/* Corps textuel de la carte étiré pour aligner les pieds de grille */
 .carte-contenu {
   padding: 22px;
   display: flex;
@@ -337,6 +381,7 @@ a {
   flex: 1;
 }
 
+/* Titre de recette affiché sur la carte */
 .carte-contenu h3 {
   font-family: var(--serif);
   font-size: 1.5rem;
@@ -344,6 +389,7 @@ a {
   margin-bottom: 10px;
 }
 
+/* Extrait descriptif occupant l'espace disponible avant le pied de carte */
 .carte-contenu p {
   font-size: 0.92rem;
   color: var(--doux);
@@ -351,6 +397,7 @@ a {
   flex: 1;
 }
 
+/* Barre inférieure indiquant le temps de préparation et l'accès à la fiche */
 .carte-pied {
   display: flex;
   justify-content: space-between;
@@ -361,6 +408,7 @@ a {
   color: var(--doux);
 }
 
+/* Lien d'ouverture de la recette souligné en rouge */
 .lien-recette {
   color: var(--rouge);
   font-weight: 700;
@@ -368,13 +416,14 @@ a {
   padding-bottom: 2px;
 }
 
-/* Bandeau menu de Noël */
+/* Section sombre dédiée aux menus de fêtes */
 .bandeau-fete {
   background: var(--rouge-sombre);
   color: #fbf4f1;
   padding: 64px 0;
 }
 
+/* Répartition en deux colonnes du bandeau de Noël */
 .bandeau-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -382,6 +431,7 @@ a {
   align-items: center;
 }
 
+/* Surtitre clair contrastant sur le fond grenat foncé */
 .rubrique-claire {
   font-size: 0.74rem;
   font-weight: 700;
@@ -391,6 +441,7 @@ a {
   margin-bottom: 12px;
 }
 
+/* Titre du bandeau de fêtes */
 .bandeau-fete h2 {
   font-family: var(--serif);
   font-size: 2.3rem;
@@ -398,16 +449,19 @@ a {
   margin-bottom: 14px;
 }
 
+/* Texte d'accompagnement adouci sur fond sombre */
 .bandeau-fete p {
   color: #ecd8d4;
 }
 
+/* Pile verticale des étapes composant le menu type */
 .menu-type {
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
 
+/* Ligne cliquable représentant un service du menu */
 .etape-menu {
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.18);
@@ -418,10 +472,12 @@ a {
   transition: background 0.2s;
 }
 
+/* Éclaircissement léger de la ligne de menu au survol */
 .etape-menu:hover {
   background: rgba(255, 255, 255, 0.16);
 }
 
+/* Libellé du moment de repas dans la ligne de menu */
 .etape-menu span {
   font-size: 0.75rem;
   text-transform: uppercase;
@@ -429,12 +485,13 @@ a {
   color: #f3c4be;
 }
 
+/* Intitulé du plat associé au service */
 .etape-menu strong {
   font-family: var(--serif);
   font-size: 1.25rem;
 }
 
-/* Carnet de courses */
+/* Encadré principal du carnet de courses avec accent supérieur grenat */
 .carnet-box {
   background: var(--papier);
   border: 1px solid var(--filet);
@@ -444,6 +501,7 @@ a {
   margin: 0 auto;
 }
 
+/* Titre d'introduction du carnet de courses */
 .carnet-intro h2 {
   font-family: var(--serif);
   font-size: 2rem;
@@ -451,6 +509,7 @@ a {
   margin-bottom: 6px;
 }
 
+/* Formulaire d'ajout rapide d'un ingrédient */
 .carnet-form {
   display: flex;
   gap: 12px;
@@ -458,6 +517,7 @@ a {
   flex-wrap: wrap;
 }
 
+/* Champ texte du formulaire de courses */
 .carnet-form input {
   flex: 1;
   min-width: 220px;
@@ -466,10 +526,12 @@ a {
   font-family: var(--sans);
 }
 
+/* Liste de base des courses (surchargée plus bas pour l'état interactif) */
 .liste-courses {
   list-style: none;
 }
 
+/* Ligne d'article simple dans le carnet */
 .liste-courses li {
   background: var(--lin);
   padding: 10px 14px;
@@ -479,7 +541,7 @@ a {
   align-items: center;
 }
 
-/* Fiche recette détaillée */
+/* Barre d'actions supérieure sur les fiches de recettes */
 .barre-retour {
   display: flex;
   justify-content: space-between;
@@ -488,6 +550,7 @@ a {
   margin-bottom: 28px;
 }
 
+/* En-tête de fiche associant repères chiffrés et photographie */
 .fiche-hero {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
@@ -497,6 +560,7 @@ a {
   border-bottom: 1px solid var(--filet);
 }
 
+/* Titre principal de la recette sur sa fiche détaillée */
 .fiche-titre {
   font-family: var(--serif);
   font-size: clamp(2.2rem, 4.5vw, 3.3rem);
@@ -505,12 +569,14 @@ a {
   margin-bottom: 16px;
 }
 
+/* Liste horizontale des métadonnées (préparation, difficulté, convives) */
 .fiche-infos {
   display: flex;
   gap: 32px;
   flex-wrap: wrap;
 }
 
+/* Libellé de chaque information de fiche */
 .fiche-infos dt {
   font-size: 0.72rem;
   text-transform: uppercase;
@@ -518,12 +584,14 @@ a {
   color: var(--doux);
 }
 
+/* Valeur mise en avant de chaque information de fiche */
 .fiche-infos dd {
   font-weight: 700;
   color: var(--rouge);
   font-size: 1.05rem;
 }
 
+/* Visuel principal encadré de la fiche recette */
 .fiche-image img {
   width: 100%;
   height: 360px;
@@ -531,6 +599,7 @@ a {
   border: 1px solid var(--filet);
 }
 
+/* Corps de fiche en deux colonnes : ingrédients à gauche, préparation à droite */
 .fiche-corps {
   display: grid;
   grid-template-columns: 1fr 1.65fr;
@@ -538,12 +607,14 @@ a {
   padding-top: 40px;
 }
 
+/* Carte claire accueillant les ingrédients ou le matériel */
 .bloc-clair {
   background: var(--papier);
   border: 1px solid var(--filet);
   padding: 26px;
 }
 
+/* En-tête de la colonne ingrédients avec sélecteur de portions */
 .entete-portions {
   display: flex;
   justify-content: space-between;
@@ -551,6 +622,7 @@ a {
   margin-bottom: 18px;
 }
 
+/* Titres de sections à l'intérieur du corps de fiche */
 .entete-portions h2,
 .colonne-etapes h2 {
   font-family: var(--serif);
@@ -558,6 +630,7 @@ a {
   color: var(--rouge-sombre);
 }
 
+/* Boîtier d'ajustement du nombre de convives */
 .compteur {
   display: flex;
   align-items: center;
@@ -566,6 +639,7 @@ a {
   padding: 4px 8px;
 }
 
+/* Boutons moins et plus du compteur de portions */
 .compteur button {
   background: none;
   border: none;
@@ -576,16 +650,19 @@ a {
   padding: 0 6px;
 }
 
+/* Liste verticale des ingrédients de la fiche */
 .liste-ing {
   list-style: none;
 }
 
+/* Séparation fine entre chaque ligne d'ingrédient */
 .liste-ing li {
   padding: 10px 0;
   border-bottom: 1px solid var(--filet);
   font-size: 0.94rem;
 }
 
+/* Libellé cliquable associant case à cocher et intitulé d'ingrédient */
 .check-ing {
   display: flex;
   align-items: center;
@@ -593,11 +670,13 @@ a {
   cursor: pointer;
 }
 
+/* Barrage visuel des ingrédients déjà cochés pendant la préparation */
 .check-ing input:checked + span {
   text-decoration: line-through;
   color: var(--doux);
 }
 
+/* Liste des ustensiles nécessaires à la recette */
 .liste-ustensiles {
   margin-top: 10px;
   padding-left: 18px;
@@ -605,16 +684,19 @@ a {
   font-size: 0.92rem;
 }
 
+/* Liste numérotée des étapes de préparation */
 .etapes {
   margin-top: 18px;
   padding-left: 22px;
 }
 
+/* Espacement entre chaque étape de cuisson */
 .etapes li {
   margin-bottom: 18px;
   font-size: 1rem;
 }
 
+/* Encadré de conseil éditorial signé par l'autrice */
 .encadre-conseil {
   margin-top: 28px;
   padding: 20px 24px;
@@ -622,12 +704,14 @@ a {
   border-left: 4px solid var(--rouge);
 }
 
+/* Titre interne de l'encadré de conseil */
 .encadre-conseil strong {
   display: block;
   color: var(--rouge-sombre);
   margin-bottom: 4px;
 }
 
+/* Pied de page éditorial avec rappel de la signature */
 .site-footer {
   border-top: 1px solid var(--filet);
   padding: 36px 0;
@@ -635,6 +719,7 @@ a {
   font-size: 0.9rem;
 }
 
+/* Alignement du contenu du pied de page sur une ou plusieurs lignes */
 .footer-inner {
   display: flex;
   justify-content: space-between;
@@ -643,11 +728,13 @@ a {
   flex-wrap: wrap;
 }
 
+/* Lien discret de retour en haut ou vers l'accueil */
 .lien-retour {
   color: var(--rouge);
   font-weight: 600;
 }
 
+/* Adaptation tablette et mobile : passage des grilles multi-colonnes sur une seule colonne */
 @media (max-width: 860px) {
   .une-grid,
   .bandeau-grid,
@@ -660,7 +747,8 @@ a {
     align-items: flex-start;
   }
 }
-/* ---------- Liste de courses interactive ---------- */
+
+/* Styles complémentaires de la liste de courses interactive gérée par taches.js */
 .liste-outils {
   display: flex;
   justify-content: space-between;
@@ -672,6 +760,7 @@ a {
   color: var(--doux);
 }
 
+/* Action textuelle pour vider les articles déjà cochés */
 .btn-texte-rouge {
   background: none;
   border: none;
@@ -683,11 +772,13 @@ a {
   cursor: pointer;
 }
 
+/* Conteneur bordé de la liste interactive */
 .liste-courses {
   list-style: none;
   border-top: 1px solid var(--filet);
 }
 
+/* Ligne d'article dans la liste de courses interactive */
 .liste-courses li.item-course {
   background: var(--papier);
   border-bottom: 1px solid var(--filet);
@@ -699,6 +790,7 @@ a {
   gap: 14px;
 }
 
+/* Zone cliquable regroupant la case à cocher et le libellé de l'article */
 .label-course {
   display: flex;
   align-items: center;
@@ -707,6 +799,7 @@ a {
   flex: 1;
 }
 
+/* Dimensionnement et teinte grenat de la case à cocher */
 .label-course input[type="checkbox"] {
   width: 17px;
   height: 17px;
@@ -714,11 +807,13 @@ a {
   cursor: pointer;
 }
 
+/* État barré appliqué aux articles marqués comme achetés */
 .item-course.est-fait .texte-course {
   text-decoration: line-through;
   color: var(--doux);
 }
 
+/* Bouton de suppression individuelle d'un article */
 .btn-supprimer {
   background: transparent;
   border: 1px solid var(--filet);
@@ -731,11 +826,13 @@ a {
   transition: all 0.15s;
 }
 
+/* Mise en évidence rouge du bouton de suppression au survol */
 .btn-supprimer:hover {
   border-color: var(--rouge);
   color: var(--rouge);
 }
 
+/* Message affiché lorsque le carnet ne contient aucun article */
 .liste-vide {
   padding: 18px 14px;
   color: var(--doux);

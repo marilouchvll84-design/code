@@ -1,6 +1,6 @@
-// Liste complète des recettes affichées sur le site
+// Tableau central regroupant les informations détaillées de chaque recette pour le catalogue et la fiche dynamique
 const RECETTES = [
-  // Magret de canard rôti à l'orange et au miel
+  // Fiche du magret de canard rôti à l'orange et au miel (plat de fête pour 4 personnes)
   {
     id: "magret-orange-miel",
     fichier: "recette-magret-orange-miel.html",
@@ -29,7 +29,7 @@ const RECETTES = [
     conseil: "Gardez la graisse de canard filtrée dans un bocal au frais : elle est incomparable pour rissoler des pommes de terre sarladaises le lendemain."
   },
 
-  // Volaille rôtie de Noël aux marrons
+  // Fiche de la volaille rôtie de Noël aux marrons et pommes de terre grenailles (6 personnes)
   {
     id: "chapon-marrons-noel",
     fichier: "recette-chapon-marrons-noel.html",
